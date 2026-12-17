@@ -1,0 +1,7 @@
+{
+  "name": "System Pilot - MVP Engine 2",
+  "description": "A professional-grade automation architect for implementing the B.L.A.S.T. protocol and A.N.T. architecture for deterministic, self-healing systems.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
